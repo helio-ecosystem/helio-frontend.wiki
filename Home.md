@@ -26,3 +26,13 @@ Este fichero contiene todas las rutas de la aplicación, y para ello, se gestion
 Ruta: https://github.com/helio-ecosystem/helio-frontend/blob/main/src/assets/config.json y https://github.com/helio-ecosystem/helio-frontend/blob/main/src/assets/config.template.json
 
 Este fichero es especial, ya que contiene el resultado final de las variables sobreescritas a partir del fichero config.template.json mediante las variables que se definen en el fichero de despliegue .yml. Esto no se puede realizar a través de los ficheros .env que contiene la aplicación debido a que la construcción de la aplicación al generar la imagen de docker se realiza con un perfil y genera todos los ficheros finales, salvo los ficheros que se encuentra en el directorio ```assets```.
+
+# Procedimiento para agregar una nueva sección
+1. En el directorio [components](https://github.com/helio-ecosystem/helio-frontend/tree/main/src/app/components) crear el directorio de la nueva sección.
+2. Dentro del directorio creado, crear su módulo correspondiente (similar al módulo de otra sección). Este módulo debe tener los atributos ```section``` y ```uri``` y los respectivos ficheros.
+3. En el módulo [components.module.ts](https://github.com/helio-ecosystem/helio-frontend/blob/main/src/app/components/components.module.ts) agregar el módulo creado anteriormente.
+4. Agregar la ruta de la sección en el fichero [routes.ts](https://github.com/helio-ecosystem/helio-frontend/blob/main/src/app/routes/routes.ts).
+5. Agregar la sección al menú que corresponda con el modo de funcionamiento en el fichero [menu.service.ts](https://github.com/helio-ecosystem/helio-frontend/blob/main/src/app/services/menu.service.ts).
+
+Nota: Si esta sección nueva utiliza servicios diferentes a los que ya existen, crearlos en el directorio de [services](https://github.com/helio-ecosystem/helio-frontend/tree/main/src/app/services).
+
