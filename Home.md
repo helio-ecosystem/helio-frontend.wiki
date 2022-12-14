@@ -36,3 +36,7 @@ Este fichero es especial, ya que contiene el resultado final de las variables so
 
 Nota: Si esta sección nueva utiliza servicios diferentes a los que ya existen, crearlos en el directorio de [services](https://github.com/helio-ecosystem/helio-frontend/tree/main/src/app/services).
 
+# Despliegue de una nueva versión
+Ruta: https://github.com/helio-ecosystem/helio-frontend/blob/main/deployment.sh
+
+Cada vez que se necesite subir una nueva versión se deberá de ejecutar este fichero introduciendo la nueva versión de la aplicación. Será necesario modificar la cuenta de docker hub que toque.
